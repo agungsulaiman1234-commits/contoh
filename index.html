@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcumalakaStore</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+<header>
+    <div class="menu-btn" id="menuBtn">☰</div>
+
+    <nav id="sidebar">
+        <button id="closeSidebar">✕</button>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Daftar Transaksi</a></li>
+            <li><a href="#">Promo & Acara</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-right">
+        <div class="icon search" id="searchIcon"><img src="assets/icons/search.png" alt="search"></div>
+        <input type="text" class="search-bar" id="searchBar" placeholder="Cari...">
+        <div class="icon disk" id="musicIcon"><img src="assets/icons/disk.png" alt="music"></div>
+        <div class="icon user" id="userIcon"><img src="assets/icons/user.png" alt="user"></div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="welcome-text">Selamat Datang di AcumalakaStore</h1>
+        <p>Tempat Top Up Game, Joki, dan Voucher Terpercaya</p>
+        <button id="beliBtn">Beli Sekarang</button>
+    </div>
+</section>
+
+<section id="trending"><h2>🔥Trending Now🔥</h2>
+    <div class="trending-list">
+        <div class="card-container">
+    <div class="card-game">
+        <div class="game-icon"><img src="assets/ml.png" alt="Mobile Legends"></div>
+        <div class="game-info">
+            <p class="game-name">Mobile Legends</p>
+            <p class="game-publisher">Moonton</p>
+        </div>
+    </div>
+
+    <div class="card-game">
+        <div class="game-icon"><img src="assets/genshin.png" alt="Genshin Impact"></div>
+        <div class="game-info">
+            <p class="game-name">Genshin Impact</p>
+            <p class="game-publisher">miHoYo</p>
+        </div>
+    </div>
+
+    <div class="card-game">
+        <div class="game-icon"><img src="assets/ff.png" alt="Free Fire"></div>
+        <div class="game-info">
+            <p class="game-name">Free Fire</p>
+            <p class="game-publisher">Garena</p>
+        </div>
+    </div>
+
+    <div class="card-game">
+        <div class="game-icon"><img src="assets/ml.png" alt="Mobile Legends"></div>
+        <div class="game-info">
+            <p class="game-name">Mobile Legends</p>
+            <p class="game-publisher">Moonton</p>
+        </div>
+    </div>
+    <div class="card-game">
+        <div class="game-icon"><img src="assets/ml.png" alt="Mobile Legends"></div>
+        <div class="game-info">
+            <p class="game-name">Mobile Legends</p>
+            <p class="game-publisher">Moonton</p>
+        </div>
+    </div>
+    
+    <div class="card-game">
+        <div class="game-icon"><img src="assets/ml.png" alt="Mobile Legends"></div>
+        <div class="game-info">
+            <p class="game-name">Mobile Legends</p>
+            <p class="game-publisher">Moonton</p>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+
+<section id="categories">
+    <div class="category">
+        <button class="cat-btn" data-cat="game">Game</button>
+        <button class="cat-btn" data-cat="joki">Joki</button>
+        <button class="cat-btn" data-cat="voucher">Voucher</button>
+        <button class="cat-btn" data-cat="pulsa">Pulsa</button>
+    </div>
+    <div id="category-content">
+        <p>Pilih salah satu kategori di atas untuk melihat daftar.</p>
+    </div>
+     <div class="trending-list">
+     <div class="game-card" data-game="ml"><img src="assets/ml.png" alt="Mobile Legends"><p>Mobile Legends</p></div>
+        <div class="game-card" data-game="ff"><img src="assets/ff.png" alt="Free Fire"><p>Free Fire</p></div>
+        <div class="game-card" data-game="genshin"><img src="assets/genshin.png" alt="Genshin Impact"><p>Genshin Impact</p></div>
+        <div class="game-card" data-game="pubg"><img src="assets/pubg.png" alt="Pubg"><p>PUBG</p></div>
+    </div>
+</section>
+
+<footer>
+    <a href="#">Home</a> | 
+    <a href="about.html">Tentang Kami</a> | 
+    <a href="https://wa.me/6283837213836" target="_blank">Contact</a>
+</footer>
+
+<!-- Popup Music -->
+<div id="musicPopup" class="popup">
+    <h3>🎵 Pemutar Musik</h3>
+    <input type="text" id="musicLink" placeholder="Tempel link lagu (mp3)">
+    <input type="file" id="musicFile" accept="audio/*">
+    <div class="music-controls">
+        <button id="playBtn">Play</button>
+        <button id="stopBtn">Stop</button>
+    </div>
+</div>
+
+<!-- Popup User -->
+<div id="userPopup" class="popup">
+    <div id="loginForm">
+        <h3>Masuk Akun</h3>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="loginBtn">Login</button>
+    </div>
+    <div id="logoutSection" style="display:none;">
+        <p>Halo, <span id="userDisplay"></span></p>
+        <button id="logoutBtn">Logout</button>
+    </div>
+</div>
+
+<audio id="bgMusic" loop></audio>
+</body>
+</html>
